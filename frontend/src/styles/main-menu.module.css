@@ -1,0 +1,224 @@
+.container {
+    min-height: 100vh;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}
+
+.main {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex: 1 0 auto;
+    margin-top: 0;
+    /* กำจัดระยะห่างด้านบน */
+}
+
+
+.banner {
+    background: linear-gradient(135deg, #add0f3, #ffffff);
+    display: flex;
+    align-items: center;
+    /* จัดแนวกลางแนวตั้ง */
+    justify-content: center;
+    /* จัดแนวกลางแนวนอน */
+    gap: 2rem;
+    /* ระยะห่างระหว่างภาพกับข้อความ */
+    padding: 2rem 3rem;
+    color: #000;
+}
+
+.banner-logo {
+    height: 7rem;
+    /* ปรับให้พอดีกับตัวหนังสือ */
+    width: auto;
+    /* รักษาอัตราส่วนภาพ */
+    flex-shrink: 0;
+}
+
+.banner-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.banner-text h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.banner-subtitle {
+    font-size: 1.5rem;
+    color: #008000;
+    margin-top: 0.5rem;
+    font-weight: bold;
+}
+
+
+.content {
+    flex: 1;
+    padding: 2rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 0;
+    /* ป้องกันการทับ */
+    position: relative;
+    /* เพื่อให้ content อยู่เหนือ banner */
+    z-index: 1;
+    /* ให้น้อยกว่า header และ banner */
+}
+
+.card-container {
+    display: flex;
+    justify-content: inherit;
+    flex-wrap: wrap;
+    gap: 6rem;
+    max-width: 1200px;
+    width: 100%;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+}
+
+.card-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    gap: 0.75rem;
+}
+
+.card {
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px #0000001a;
+    box-sizing: border-box;
+    color: #000;
+    cursor: pointer;
+    height: 290px;
+    justify-content: center;
+    padding: 1.5rem;
+    text-align: center;
+    transition: all .3s ease;
+    width: 349px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.card.rspm {
+    background: linear-gradient(135deg, #87ceeb, #00bfff);
+}
+
+.card.ipms {
+    background: linear-gradient(135deg, #ff7f9c, #ff4d6d);
+}
+
+.card.swts {
+    background: linear-gradient(135deg, #ea4ec9, #ff99cc);
+}
+
+.card.dashbord {
+    background: linear-gradient(135deg, #7fffd4, #20b2aa);
+    /* ฟ้าอมเขียว-เขียวทะเล */
+}
+
+.card.admin {
+    background: linear-gradient(135deg, #ffd700, #ffb347);
+    /* เหลืองทอง-ส้มพีช */
+}
+
+.card h3 {
+    color: #008000;
+    margin: 0.5rem 0;
+    font-size: 2.5rem;
+    box-shadow: #000;
+    -webkit-text-stroke: .5px #fff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.card p {
+    margin: 0.5rem 0;
+    font-size: 1rem;
+    color: #444;
+    text-align: center;
+}
+
+.card-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    color: #0066cc;
+}
+
+.card-caption {
+    border-radius: 5px;
+    color: #000;
+    font-size: .9rem;
+    font-style: italic;
+    margin-top: .75rem;
+    padding: .25rem;
+    text-align: center;
+    white-space: nowrap;
+    width: 110%;
+}
+
+/* ✅ Responsive Layout */
+@media (max-width: 1024px) {
+    .card {
+        flex: 1 1 calc(50% - 1rem);
+    }
+}
+
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 1.5rem;
+    }
+
+    .banner-logo {
+        display: none;
+        /* ซ่อนโลโก้ */
+    }
+
+    .banner-text {
+        padding-top: 0;
+        align-items: center;
+        white-space: normal;
+    }
+
+    .banner-subtitle {
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+        padding-top: 0;
+        white-space: normal;
+    }
+
+
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .content {
+        padding: 1rem;
+    }
+}

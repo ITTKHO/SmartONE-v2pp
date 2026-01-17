@@ -1,0 +1,1047 @@
+/* ===========================
+   🔷 Layout หลัก
+=========================== */
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainContainer {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background: #f0f4f8;
+  padding: 30px 40px;
+}
+
+/* ===========================
+   🔷 Container กลาง
+=========================== */
+.container {
+  flex: 1;
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  font-family: "Kanit", sans-serif;
+}
+
+.pageTitle {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #003366;
+  text-align: center;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #007bff;
+  padding-bottom: 10px;
+}
+/* ===========================
+   🔷 Header ติดตามผล
+=========================== */
+.trackHeader {
+  width: 100%;
+  background: #f0f6ff; /* ฟ้าอ่อน */
+  border: 1px solid #d4e1f7;
+  border-radius: 12px;
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* ซ้าย – ขวา */
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  box-sizing: border-box;
+    margin-bottom: 25px;
+}
+
+/* 🔹 ฝั่งซ้าย */
+.trackLeft {
+  display: flex;
+  align-items: center;
+}
+
+.trackTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #003d7a;
+  margin: 0;
+  font-family: "Kanit", sans-serif;
+}
+
+/* 🔹 ฝั่งขวา */
+.trackRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.timeNow {
+  font-size: 0.95rem;
+  color: #444;
+  font-weight: 500;
+  white-space: nowrap;
+  font-family: "Kanit", sans-serif;
+}
+
+/* 🔽 Dropdown */
+.trackDropdown,
+.trackDropdownYear {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #c5d4ea;
+  background: white;
+  font-family: "Kanit", sans-serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.trackDropdown:hover,
+.trackDropdownYear:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.25);
+}
+
+.trackDropdown:focus,
+.trackDropdownYear:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.25);
+}
+
+
+/* ===========================
+   🔷 Summary Card
+=========================== */
+.summaryContainer {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.summaryCard {
+  flex: 1;
+  border-radius: 12px;
+  padding: 20px 25px;
+  color: white;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.summaryCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.20);
+}
+
+.summaryValue {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.summaryIcon {
+  text-align: right;
+  font-size: 1.5rem;
+}
+
+/* ===========================
+   🔷 ตารางข้อมูล
+=========================== */
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  font-family: "Kanit", sans-serif;
+}
+
+.dataTable th {
+  padding: 12px;
+  background: #007bff;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.dataTable td {
+  padding: 10px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  font-size: 0.95rem;
+}
+
+.dataTable tr:hover td {
+  background: #f5f9ff;
+}
+
+/* ===========================
+   🔷 Status Badge
+=========================== */
+.statusBadge {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: inline-block;
+}
+
+.statusWhite {
+  background: #fff;
+  color: #444;
+  border: 1px solid #ccc;
+}
+
+.statusYellow {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeeba;
+}
+
+.statusBlue {
+  background: #cce5ff;
+  color: #004085;
+  border: 1px solid #b8daff;
+}
+
+.statusGreen {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+/* ===========================
+   🔷 Action Buttons (ดู แก้ไข ลบ)
+=========================== */
+.actionBtns {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.iconBtn,
+.iconBtnEdit,
+.iconBtnDelete {
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.iconBtn:hover {
+  color: #007bff;
+  transform: scale(1.2);
+}
+
+.iconBtnEdit:hover {
+  color: #ff9900;
+  transform: scale(1.2);
+}
+
+.iconBtnDelete:hover {
+  color: #ff3b3b;
+  transform: scale(1.2);
+}
+
+/* ===========================
+   🔷 Popup แสดงข้อมูล
+=========================== */
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popupBox {
+  width: 480px;
+  background: #fff;
+  border-radius: 14px;
+  padding: 25px 30px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  animation: zoomIn 0.25s ease forwards;
+  font-family: "Kanit", sans-serif;
+}
+
+.popupBox h3 {
+  font-size: 1.3rem;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.popupBox p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.closeBtn {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.closeBtn:hover {
+  background: #0056b3;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to   { transform: scale(1); opacity: 1; }
+}
+.popupDeleteBox {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: zoomIn 0.25s ease;
+}
+
+.deleteBtnRow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.cancelBtn {
+  background: #ccc;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.confirmDeleteBtn {
+  background: #d9534f;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.popupBoxLarge {
+  width: 70%;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  max-height: 90vh;
+  overflow-y: auto;
+  
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.imageRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.previewImg {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.popupOverlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+/* ====== Popup Edit Box ====== */
+.popupEditBox {
+  width: 55%;
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  animation: zoomIn 0.25s ease;
+  font-family: "Kanit", sans-serif;
+  max-height: 81vh;
+  overflow-y: auto;
+  margin-bottom: -69px;
+}
+
+.popupTitle {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 20px;
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+}
+
+/* ====== Grid Layout ====== */
+.editGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 25px;
+  margin-bottom: 25px;
+}
+
+.fieldGroup label {
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #003d7a;
+  display: block;
+}
+
+.fieldGroupFull {
+  grid-column: span 2;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c5d4ea;
+  background: #f9fbff;
+  font-size: 1rem;
+  transition: 0.2s;
+}
+
+
+.textAreaField {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #c5d4ea;
+  background: #f9fbff;
+  font-size: 1rem;
+  transition: 0.2s;
+  resize: none;          /* ห้ามลากยืด */
+  height: 90px;          /* ความสูงคงที่ */
+  overflow-y: auto;      /* แสดงแถบเลื่อนถ้าข้อความยาว */
+}
+.inputField:focus,
+.textAreaField:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.25);
+  outline: none;
+}
+
+/* ====== Buttons ====== */
+.btnRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+}
+
+.saveBtn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.saveBtn:hover {
+  background: #0056b3;
+}
+
+.cancelBtn {
+  background: #ccc;
+  color: #333;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background: #b3b3b3;
+}
+/* === Popup Edit Full === */
+.editGridFull {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 25px;
+  margin-bottom: 25px;
+}
+
+.fieldGroup,
+.fieldGroupFull {
+  display: flex;
+  flex-direction: column;
+}
+
+.fieldGroupFull {
+  grid-column: span 2;
+}
+
+/* ===============================
+   📱 Responsive Layout
+   รองรับทุกขนาดหน้าจอ
+================================*/
+
+/* 🖥️ ขนาดใหญ่ (Desktop > 1200px) */
+@media (min-width: 1200px) {
+  .mainContainer {
+    padding: 30px 40px;
+  }
+  .container {
+    padding: 30px 40px;
+  }
+  .summaryContainer {
+    flex-direction: row;
+  }
+  .trackHeader {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .popupBox {
+    width: 480px;
+  }
+  .popupDeleteBox {
+    width: 420px;
+  }
+  .popupBoxLarge {
+    width: 70%;
+  }
+  .popupEditBox {
+    width: 55%;
+  }
+  .editGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .editGridFull {
+    grid-template-columns: 1fr 1fr;
+  }
+  .dataTable th, .dataTable td {
+    padding: 12px 10px;
+  }
+}
+
+/* 💻 ขนาดกลาง (Laptop / Tablet แนวนอน: 992px - 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .mainContainer {
+    padding: 25px 30px;
+  }
+  .container {
+    padding: 25px 30px;
+  }
+  .pageTitle {
+    font-size: 1.5rem;
+  }
+  .trackHeader {
+    padding: 15px 20px;
+  }
+  .trackTitle {
+    font-size: 1.1rem;
+  }
+  .timeNow, .trackDropdown, .trackDropdownYear {
+    font-size: 0.9rem;
+  }
+  .summaryContainer {
+    flex-direction: row;
+    gap: 15px;
+  }
+  .summaryCard {
+    padding: 15px 20px;
+    height: 110px;
+  }
+  .summaryValue {
+    font-size: 1.8rem;
+  }
+  .dataTable th, .dataTable td {
+    padding: 10px 8px;
+    font-size: 0.9rem;
+  }
+  .popupBox {
+    width: 450px;
+    padding: 20px 25px;
+  }
+  .popupDeleteBox {
+    width: 380px;
+    padding: 20px;
+  }
+  .popupBoxLarge {
+    width: 80%;
+  }
+  .popupEditBox {
+    width: 65%;
+    padding: 25px 30px;
+  }
+  .editGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 20px;
+  }
+  .editGridFull {
+    grid-template-columns: 1fr 1fr;
+  }
+  .previewImg {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* 📱 Tablet (768px - 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .mainContainer {
+    padding: 20px;
+  }
+  .container {
+    padding: 20px;
+  }
+  .pageTitle {
+    font-size: 1.4rem;
+  }
+  .trackHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+  }
+  .trackRight {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .summaryContainer {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .summaryCard {
+    height: auto;
+    padding: 15px;
+  }
+  .dataTable {
+    font-size: 0.9rem;
+  }
+  .dataTable th, .dataTable td {
+    padding: 8px;
+  }
+  .actionBtns {
+    gap: 10px;
+  }
+  .popupOverlay {
+    padding: 10px;
+  }
+  .popupBox {
+    width: 90%;
+    padding: 20px;
+  }
+  .popupDeleteBox {
+    width: 90%;
+    padding: 20px;
+  }
+  .popupBoxLarge {
+    width: 90%;
+    padding: 20px;
+  }
+  .popupEditBox {
+    width: 90%;
+    padding: 20px 25px;
+    max-height: 85vh;
+  }
+  .editGrid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .editGridFull {
+    grid-template-columns: 1fr;
+  }
+  .fieldGroupFull {
+    grid-column: span 1;
+  }
+  .btnRow {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+  .imageRow {
+    justify-content: center;
+  }
+  .previewImg {
+    width: 100px;
+    height: 100px;
+  }
+}
+
+/* 📲 มือถือแนวนอน (480px - 767px) */
+@media (max-width: 767px) and (min-width: 480px) {
+  .mainContainer {
+    padding: 15px;
+  }
+  .container {
+    padding: 15px;
+    border-radius: 8px;
+  }
+  .pageTitle {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+  }
+  .trackHeader {
+    flex-direction: column;
+    gap: 10px;
+    padding: 12px;
+  }
+  .trackTitle {
+    font-size: 1.1rem;
+  }
+  .trackRight {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .trackDropdown, .trackDropdownYear {
+    width: 100%;
+  }
+  .summaryContainer {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .summaryCard {
+    height: auto;
+    padding: 15px;
+  }
+  .summaryValue {
+    font-size: 1.6rem;
+  }
+  .dataTable {
+    overflow-x: auto;
+    display: block;
+  }
+  .dataTable th, .dataTable td {
+    padding: 8px 6px;
+    font-size: 0.85rem;
+  }
+  .statusBadge {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+  }
+  .actionBtns {
+    gap: 8px;
+  }
+  .iconBtn, .iconBtnEdit, .iconBtnDelete {
+    font-size: 1.1rem;
+  }
+  .popupBox {
+    width: 95%;
+    padding: 15px 20px;
+  }
+  .popupDeleteBox {
+    width: 95%;
+    padding: 15px;
+  }
+  .popupBoxLarge {
+    width: 95%;
+    padding: 15px;
+    max-height: 80vh;
+  }
+  .popupEditBox {
+    width: 95%;
+    padding: 15px 20px;
+    max-height: 80vh;
+  }
+  .popupTitle {
+    font-size: 1.3rem;
+  }
+  .editGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .editGridFull {
+    grid-template-columns: 1fr;
+  }
+  .fieldGroupFull {
+    grid-column: span 1;
+  }
+  .inputField, .textAreaField {
+    font-size: 0.95rem;
+  }
+  .btnRow {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .saveBtn, .cancelBtn {
+    width: 100%;
+  }
+  .infoGrid {
+    grid-template-columns: 1fr;
+  }
+  .imageRow {
+    flex-direction: column;
+    align-items: center;
+  }
+  .previewImg {
+    width: 100%;
+    height: auto;
+    max-width: 150px;
+  }
+}
+
+/* 📱 มือถือเล็ก (ต่ำกว่า 480px) */
+@media (max-width: 479px) {
+  .mainContainer {
+    padding: 10px;
+  }
+  .container {
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: none;
+    width: 100%;
+  }
+  .pageTitle {
+    font-size: 1.2rem;
+    text-align: left;
+    margin-bottom: 15px;
+  }
+  .trackHeader {
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 8px;
+  }
+  .trackTitle {
+    font-size: 1rem;
+  }
+  .trackRight {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .timeNow {
+    font-size: 0.85rem;
+  }
+  .trackDropdown, .trackDropdownYear {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+  .summaryContainer {
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .summaryCard {
+    height: auto;
+    padding: 10px 15px;
+  }
+  .summaryValue {
+    font-size: 1.4rem;
+  }
+  .summaryIcon {
+    font-size: 1.2rem;
+  }
+  .dataTable {
+    overflow-x: auto;
+    display: block;
+    font-size: 0.8rem;
+  }
+  .dataTable th, .dataTable td {
+    padding: 6px 4px;
+  }
+  .statusBadge {
+    font-size: 0.75rem;
+    padding: 3px 6px;
+  }
+  .actionBtns {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .iconBtn, .iconBtnEdit, .iconBtnDelete {
+    font-size: 1rem;
+  }
+  .popupOverlay {
+    align-items: flex-start;
+    padding-top: 20px;
+  }
+  .popupBox {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+  }
+  .popupDeleteBox {
+    width: 100%;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+  }
+  .popupBoxLarge {
+    width: 100%;
+    padding: 15px;
+    max-height: none;
+    border-radius: 10px 10px 0 0;
+  }
+  .popupEditBox {
+    width: 100%;
+    padding: 15px;
+    max-height: none;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 0;
+  }
+  .popupTitle {
+    font-size: 1.2rem;
+  }
+  .editGrid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .editGridFull {
+    grid-template-columns: 1fr;
+  }
+  .fieldGroupFull {
+    grid-column: span 1;
+  }
+  .inputField, .textAreaField {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+  }
+  .textAreaField {
+    height: 80px;
+  }
+  .btnRow {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .saveBtn, .cancelBtn {
+    width: 100%;
+    padding: 8px;
+  }
+  .deleteBtnRow {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .confirmDeleteBtn, .cancelBtn {
+    width: 100%;
+  }
+  .closeBtn {
+    width: 100%;
+    padding: 8px;
+  }
+  .infoGrid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .imageRow {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .previewImg {
+    width: 100%;
+    height: auto;
+    max-width: 120px;
+  }
+}
+.addBtnContainer {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end; /* ดันปุ่มไปมุมขวา */
+  margin: 20px 0;
+}
+
+.addSquareButton {
+  background: #28a745; /* เขียวหลัก */
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 10px; /* โค้งนิด ๆ */
+  border: none;
+  cursor: pointer;
+
+  transition: 0.25s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+.addSquareButton:hover {
+  background: #22c55e; /* เขียวสดขึ้น */
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+/* container หลักสำหรับฟิลเตอร์ทั้งหมด */
+.filterRow {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;   /* 🔥 ชิดขวาทั้งชุด */
+  align-items: center;
+  gap: 12px;                   /* ระยะห่างระหว่างรายการ */
+  margin: 20px 0;
+}
+
+/* กลุ่ม dropdown */
+.filterGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;                   /* ฟิลเตอร์สถานะ + ปี อยู่ติดกันแนวนอน */
+}
+
+/* dropdown สถานะ */
+.filterStatusSelect,
+.filterYearSelect {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #d0d7de;
+  background: #fff;
+
+  font-size: 15px;
+  color: #333;
+  cursor: pointer;
+
+  box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+  transition: 0.2s ease-in-out;
+}
+
+.filterStatusSelect:hover,
+.filterYearSelect:hover {
+  border-color: #28a745;
+}
+
+/* ปุ่ม + ติดขวา */
+.filterAddButtonWrap {
+  display: flex;
+  align-items: center;
+}
+
+/* ปุ่ม + */
+.filterAddButton {
+  background: #28a745;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 10px 22px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+  transition: 0.25s ease-in-out;
+}
+
+.filterAddButton:hover {
+  background: #22c55e;
+  transform: translateY(-2px);
+  box-shadow: 0px 6px 14px rgba(0,0,0,0.2);
+}
